@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen Reader</title>
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="reader.css">
+  <script type="module" src="reader.js"></script>
+  <script src="../content/content.js" defer></script>
+</head>
+<body>
+  <header class="rbar">
+    <div class="rbar-left">
+      <span class="rlogo" id="rlogo"></span>
+      <div class="rtitle-wrap">
+        <div class="rtitle" id="title">Loading PDF…</div>
+        <div class="rsub" id="sub">Lumen Reader</div>
+      </div>
+    </div>
+    <div class="rbar-mid">
+      <button class="icon-btn sm" id="zoom-out" title="Zoom out">−</button>
+      <button class="zoom-label" id="zoom-label" title="Fit to width">100%</button>
+      <button class="icon-btn sm" id="zoom-in" title="Zoom in">+</button>
+      <span class="sep"></span>
+      <input class="page-in" id="page-in" value="1" aria-label="Page number">
+      <span class="faint" id="page-count">/ –</span>
+    </div>
+    <div class="rbar-right">
+      <button class="btn sm" id="snap" title="Snap a region (Alt+Shift+S)"></button>
+      <button class="btn sm primary" id="ask" title="Open Lumen side panel"></button>
+      <a class="icon-btn sm" id="original" title="Open in Chrome's viewer" target="_self"></a>
+    </div>
+  </header>
+  <main class="pages" id="pages">
+    <div class="rstate" id="state"><div class="spinner"></div><div>Opening document…</div></div>
+  </main>
+  <div class="hint-pill" id="hint">Highlight any text and press <b>Ask</b> — Lumen already read this PDF.</div>
+</body>
+</html>

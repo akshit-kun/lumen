@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lumen</title>
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="../lib/katex/katex.min.css">
+  <link rel="stylesheet" href="sidepanel.css">
+  <script src="../lib/marked.umd.js"></script>
+  <script src="../lib/purify.min.js"></script>
+  <script src="../lib/katex/katex.min.js"></script>
+  <script src="../lib/highlight.min.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button class="brand" id="brand" title="New chat">
+        <span class="brand-logo"></span>
+        <span class="brand-name">Lumen</span>
+      </button>
+      <button class="conn" id="conn" title="Model status">
+        <span class="dot pulse warn" id="conn-dot"></span>
+        <span class="conn-label" id="conn-label">Connecting…</span>
+      </button>
+      <nav class="nav" id="nav"></nav>
+    </header>
+
+    <div class="paused hidden" id="paused">
+      <span>Lumen is paused on pages.</span>
+      <button class="btn sm primary" id="resume">Turn on</button>
+    </div>
+
+    <main id="views">
+      <section class="view" id="view-chat"></section>
+      <section class="view" id="view-history"></section>
+      <section class="view" id="view-library"></section>
+      <section class="view" id="view-settings"></section>
+      <section class="view" id="view-setup"></section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+  "manifest_version": 3,
+  "name": "Lumen — Local AI Study Companion",
+  "short_name": "Lumen",
+  "version": "1.0.0",
+  "description": "A private, local-LLM study companion. Highlight anything, ask, snap, quiz yourself and build flashcards — powered by Ollama on your own GPU.",
+  "minimum_chrome_version": "120",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "Lumen",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "options_page": "sidepanel/sidepanel.html?view=settings&full=1",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "sidePanel",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "contextMenus",
+    "favicon",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content/content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "commands": {
+    "open-panel": {
+      "suggested_key": { "default": "Alt+Shift+L" },
+      "description": "Open the Lumen side panel"
+    },
+    "snap": {
+      "suggested_key": { "default": "Alt+Shift+S" },
+      "description": "Snap a region of the screen"
+    },
+    "ask-selection": {
+      "suggested_key": { "default": "Alt+Shift+A" },
+      "description": "Ask Lumen about the selected text"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

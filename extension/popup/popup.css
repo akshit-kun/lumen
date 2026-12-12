@@ -1,0 +1,39 @@
+html, body { height: auto; }
+body { width: 280px; background: var(--bg); }
+.pop { padding: 14px 14px 12px; display: flex; flex-direction: column; gap: 4px; }
+.pop-head { display: flex; align-items: center; gap: 8px; padding: 0 2px 10px; }
+.pop-logo { display: grid; color: var(--accent); }
+.pop-logo svg { width: 18px; height: 18px; display: block; }
+.pop-name { font: 500 17px/1.1 var(--serif); }
+.pop-tag { display: none; }
+
+.power { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 2px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); cursor: pointer; }
+.power-state { font-weight: 500; font-size: 13.5px; }
+.power-sub { font-size: 12px; color: var(--muted); }
+.switch.big { width: 34px; height: 20px; }
+
+.status { display: flex; align-items: center; gap: 8px; padding: 9px 2px; border: 0; background: transparent; cursor: pointer; text-align: left; font-size: 12.5px; color: var(--muted); }
+.status:hover { color: var(--text); }
+.status .dot.ok { display: none; }
+.status-text { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.pop-actions { display: grid; grid-template-columns: 1fr auto; gap: 6px; padding-top: 4px; }
+.pop-btn { display: flex; align-items: center; justify-content: center; gap: 7px; height: 32px; padding: 0 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-strong); background: transparent; cursor: pointer; font-weight: 500; font-size: 13px; }
+.pop-btn:hover { background: var(--hover); }
+.pop-btn.primary { background: var(--text); color: var(--bg); border-color: transparent; }
+.pop-btn.primary:hover { background: var(--text-2); }
+.pop-btn span { display: grid; }
+.pop-btn svg { width: 15px; height: 15px; }
+.pop-btn.primary span { display: none; }
+.pop-btn:disabled { opacity: .45; cursor: default; }
+
+.due { display: flex; align-items: center; gap: 8px; padding: 9px 2px 2px; border: 0; background: transparent; cursor: pointer; font-size: 12.5px; color: var(--muted); text-align: left; }
+.due:hover { color: var(--text); }
+.due svg { width: 14px; height: 14px; }
+.due b { font-weight: 500; color: var(--text-2); }
+
+.pop-foot { display: flex; align-items: center; gap: 6px; padding: 10px 2px 0; margin-top: 6px; border-top: 1px solid var(--border); font-size: 12px; }
+.link-btn { border: 0; background: transparent; padding: 0; color: var(--muted); cursor: pointer; font-size: 12px; }
+.link-btn:hover { color: var(--text); }
+.spacer { flex: 1; }
+.pop-foot .kbd { font-size: 10px; padding: 0 4px; }

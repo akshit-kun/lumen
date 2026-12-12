@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lumen</title>
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <div class="pop">
+    <header class="pop-head">
+      <span class="pop-logo" id="logo"></span>
+      <div class="pop-title">
+        <div class="pop-name">Lumen</div>
+        <div class="pop-tag">Local AI study companion</div>
+      </div>
+    </header>
+
+    <label class="power" id="power">
+      <div class="power-text">
+        <div class="power-state" id="power-state">On</div>
+        <div class="power-sub" id="power-sub">Ask button & snaps active on pages</div>
+      </div>
+      <span class="switch big"><input type="checkbox" id="enabled"><span class="track"></span></span>
+    </label>
+
+    <button class="status" id="status">
+      <span class="dot warn pulse" id="dot"></span>
+      <span class="status-text" id="status-text">Checking Ollama…</span>
+    </button>
+
+    <div class="pop-actions">
+      <button class="pop-btn primary" id="open"><span id="ico-open"></span>Open Lumen</button>
+      <button class="pop-btn" id="snap"><span id="ico-snap"></span>Snap</button>
+    </div>
+
+    <button class="due hidden" id="due"></button>
+
+    <footer class="pop-foot">
+      <button class="link-btn" id="settings">Settings</button>
+      <span class="faint">·</span>
+      <button class="link-btn" id="setup">Setup guide</button>
+      <span class="spacer"></span>
+      <span class="kbd">Alt</span><span class="kbd">Shift</span><span class="kbd">L</span>
+    </footer>
+  </div>
+</body>
+</html>
